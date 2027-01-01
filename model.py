@@ -34,8 +34,12 @@ def encode_char(ch, stoi):
     # TODO: look up ch in the stoi mapping and return its id
     return stoi[ch]
 
-# Step 5 - encode_string (not yet solved)
-# TODO: implement
+# Step 5 - encode_string
+def encode_string(text, stoi):
+    """Encode a full string into a list of token ids using stoi."""
+    # TODO: map each char in text through stoi (via encode_char) into a list of ids
+    ch_str = [encode_char(ch, stoi) for ch in text]
+    return ch_str
 
 # Step 6 - decode_int (not yet solved)
 # TODO: implement
