@@ -22,8 +22,11 @@ def build_stoi(vocab):
     vocab_dict = {ch: i for i, ch in enumerate(vocab)}
     return vocab_dict
 
-# Step 3 - build_itos (not yet solved)
-# TODO: implement
+# Step 3 - build_itos
+def build_itos(vocab):
+    """Return a dict mapping each index 0..len(vocab)-1 to its character."""
+    # TODO: build an int-to-string lookup from the vocab list
+    return {i: ch for i, ch in enumerate(vocab)}
 
 # Step 4 - encode_char (not yet solved)
 # TODO: implement
