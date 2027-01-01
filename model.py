@@ -51,8 +51,8 @@ def decode_int(token_id, itos):
 def decode_ids(ids, itos):
     """Decode a list of token ids into a string using itos."""
     # TODO: map each id through decode_int and join the characters into one string.
-    ch_ids = [decode_int(num, itos) for num in ids]
-    return "".join(ch_ids)
+    ch_str = [decode_int(num, itos) for num in ids]
+    return "".join(ch_str)
 
 # Step 8 - make_1d_array (not yet solved)
 # TODO: implement
