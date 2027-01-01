@@ -38,8 +38,8 @@ def encode_char(ch, stoi):
 def encode_string(text, stoi):
     """Encode a full string into a list of token ids using stoi."""
     # TODO: map each char in text through stoi (via encode_char) into a list of ids
-    ch_str = [encode_char(ch, stoi) for ch in text]
-    return ch_str
+    ch_ids = [encode_char(ch, stoi) for ch in text]
+    return ch_ids
 
 # Step 6 - decode_int
 def decode_int(token_id, itos):
