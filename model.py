@@ -236,8 +236,15 @@ def naive_softmax_1d(logits):
     exps = array_exp(logits)
     return exps / sum_all(exps)
 
-# Step 31 - softmax_overflow_demo (not yet solved)
-# TODO: implement
+# Step 31 - softmax_overflow_demo
+def softmax_overflow_demo(large_value):
+    """Show that naive exp overflows on a large logit.
+
+    Return {'naive_exp': float, 'overflowed': bool}.
+    """
+    # TODO: exponentiate large_value via array_exp and report whether it is inf.
+    val = float(array_exp(np.array([large_value], dtype = float))[0])
+    return {'naive_exp': val, 'overflowed': bool(np.isinf(val))}
 
 # Step 32 - stable_softmax_1d (not yet solved)
 # TODO: implement
