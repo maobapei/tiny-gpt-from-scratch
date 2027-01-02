@@ -256,8 +256,15 @@ def stable_softmax_1d(logits):
     exps = array_exp(shifted)
     return exps / sum_all(exps)
 
-# Step 33 - stable_softmax_2d_rowwise (not yet solved)
-# TODO: implement
+# Step 33 - stable_softmax_2d_rowwise
+import numpy as np
+
+def stable_softmax_2d_rowwise(logits):
+    """Row-wise numerically stable softmax of a 2D logits array."""
+    # TODO: turn each row of logits into a probability distribution without overflowing
+    row_max = max_along_axis(logits, axis=1)[:, None]
+    exps = array_exp(logits - row_max)
+    return exps / sum_keepdims(exps, axis=1)
 
 # Step 34 - read_text_file (not yet solved)
 # TODO: implement
